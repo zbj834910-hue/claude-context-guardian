@@ -1,0 +1,11 @@
+{
+  "name": "context-guardian",
+  "version": "0.1.0",
+  "description": "三层防护 Claude Code 上下文窗口：预防(token 监控)、检测(PreCompact 自动备份)、恢复(自动归档+CLAUDE.md 交接)。",
+  "author": {
+    "name": "zbj"
+  },
+  "homepage": "file:///${CLAUDE_PLUGIN_ROOT}/README.md",
+  "license": "MIT",
+  "keywords": ["context", "tokens", "compaction", "backup", "memory"]
+}
